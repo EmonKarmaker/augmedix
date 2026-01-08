@@ -1,0 +1,17 @@
+# 1. Verify all tests pass
+pytest tests/ -v
+
+# 2. Verify CLI works
+python hl7_parser.py tests/fixtures/valid_single.hl7 --pretty
+
+# 3. Verify multiple messages work
+python hl7_parser.py tests/fixtures/valid_multiple.hl7 --pretty
+
+# 4. Verify error handling works
+python hl7_parser.py tests/fixtures/wrong_type.hl7
+
+# 5. Verify warning for missing optional segment
+python hl7_parser.py tests/fixtures/missing_pid.hl7 --pretty
+
+# 6. Verify malformed input fails clearly
+python hl7_parser.py tests/fixtures/malformed.hl7

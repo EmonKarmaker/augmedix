@@ -1,0 +1,36 @@
+ticket_id,source,provider_id,site_id,subject,body,created_at,priority_hint
+1,Zendesk,DrLee,AlphaMed,"HPI missing chronic conditions","The AI-generated HPI completely missed my patient's chronic back pain history and Type 2 diabetes. I had to manually add 3 paragraphs. This happens frequently with complex patients.",2025-07-10T09:15:00Z,high
+2,Email,NPChen,GammaCare,"App crashes on note save","Every time I try to save a note for a new patient, the app freezes and I get a white screen. I've lost 3 notes today. Using Chrome on Windows 10. Error message says 'undefined is not a function'.",2025-07-10T09:22:00Z,critical
+3,Zendesk,DrPatel,BetaClin,"Question about templates","How do I customize my SOAP note template? I want to add a specific section for wound care assessments.",2025-07-10T09:30:00Z,low
+4,Email,DrSingh,DeltaHealth,"Note formatting broken","Bullet points in my Assessment section keep disappearing after I sign the note. The preview looks fine but the final PDF is wrong.",2025-07-10T09:45:00Z,medium
+5,Zendesk,DrMartinez,AlphaMed,"Medication list incomplete","Scribe only captured 2 of the 5 medications we discussed. Patient is on metformin, lisinopril, atorvastatin, amlodipine, and omeprazole but only metformin and lisinopril appeared.",2025-07-10T10:00:00Z,high
+6,Email,NPWilliams,GammaCare,"Cannot access account","I'm locked out of my account. Tried resetting password 3 times but never received the email.",2025-07-10T10:15:00Z,medium
+7,Zendesk,DrKim,BetaClin,"Wrong diagnosis recorded","The AI wrote 'acute bronchitis' but I clearly said 'acute sinusitis' during the encounter. I have the recording if needed.",2025-07-10T10:30:00Z,critical
+8,Email,DrJohnson,DeltaHealth,"Issue with system","Something is wrong. Please help.",2025-07-10T10:45:00Z,unknown
+9,Zendesk,DrLee,AlphaMed,"Slow performance","Notes are taking 45+ seconds to generate. It used to be under 10 seconds. Started happening yesterday around 3pm.",2025-07-10T11:00:00Z,medium
+10,Email,NPChen,GammaCare,"Training request","We have 3 new nurse practitioners starting next week. Can we schedule onboarding training sessions?",2025-07-10T11:15:00Z,low
+11,Zendesk,DrPatel,BetaClin,"Hallucination in note","The AI added 'patient denies chest pain' but we never discussed chest pain at all. This is a liability concern.",2025-07-10T11:30:00Z,critical
+12,Email,DrSingh,DeltaHealth,"Billing code suggestions wrong","CPT codes suggested don't match the encounter. Suggested 99213 but this was clearly a 99214 level visit with 4 body systems examined.",2025-07-10T11:45:00Z,high
+13,Zendesk,DrMartinez,AlphaMed,"Request for feature","Would love to have voice commands for editing notes. Is this on the roadmap?",2025-07-10T12:00:00Z,low
+14,Email,NPWilliams,GammaCare,"Scribe not starting","Clicked record button but nothing happens. Microphone permissions are enabled. Tried on Chrome and Safari.",2025-07-10T12:15:00Z,high
+15,Zendesk,DrKim,BetaClin,"Problem","Not happy with the service.",2025-07-10T12:30:00Z,unknown
+16,Email,DrJohnson,DeltaHealth,"Patient name wrong","Note has 'John Smith' but patient is 'Jane Smith'. Gender pronouns are also wrong throughout the note.",2025-07-10T12:45:00Z,critical
+17,Zendesk,DrLee,AlphaMed,"API integration failing","Our EHR integration stopped working. Notes aren't syncing to Epic. Last successful sync was 2 days ago. Integration ID: INT-4521",2025-07-10T13:00:00Z,critical
+18,Email,NPChen,GammaCare,"How to export notes","What's the best way to export all notes from last month for our quality review meeting?",2025-07-10T13:15:00Z,low
+19,Zendesk,DrPatel,BetaClin,"Physical exam section missing details","AI only captured 'HEENT normal' but I did a full cardiovascular and respiratory exam that wasn't documented.",2025-07-10T13:30:00Z,high
+20,Email,DrSingh,DeltaHealth,"Duplicate notes created","System created 2 identical notes for same patient encounter. Deleted one but worried about audit trail.",2025-07-10T13:45:00Z,medium
+21,Zendesk,DrMartinez,AlphaMed,"Scribe captured personal conversation","Note includes a conversation I had with my nurse about lunch plans. This is embarrassing and unprofessional.",2025-07-10T14:00:00Z,high
+22,Email,NPWilliams,GammaCare,"Mobile app issues","The iOS app keeps crashing when I try to view patient history. iPhone 14 Pro, iOS 17.4. Happens every time.",2025-07-10T14:15:00Z,high
+23,Zendesk,DrKim,BetaClin,"Allergy not documented","Patient's severe penicillin allergy was discussed but not captured in the note. Critical safety issue.",2025-07-10T14:30:00Z,critical
+24,Email,DrJohnson,DeltaHealth,"Add new provider to account","We hired Dr. Sarah Thompson. Please add her to our practice account with full access.",2025-07-10T14:45:00Z,low
+25,Zendesk,DrLee,AlphaMed,"Transcription accuracy poor","Audio quality was fine but transcription had many errors: 'hypertension' became 'hypotension', 'bilateral' became 'unilateral'.",2025-07-10T15:00:00Z,high
+26,Email,NPChen,GammaCare,"Not working","Help",2025-07-10T15:15:00Z,unknown
+27,Zendesk,DrPatel,BetaClin,"Assessment section too verbose","AI writes 3 paragraphs when I just need 2-3 sentences. Takes longer to edit than to write from scratch.",2025-07-10T15:30:00Z,low
+28,Email,DrSingh,DeltaHealth,"HIPAA concern","A note from a different provider at a different site appeared in my queue. This seems like a serious privacy breach.",2025-07-10T15:45:00Z,critical
+29,Zendesk,DrMartinez,AlphaMed,"Procedure note template broken","Op-note template shows blank fields for surgical details even after I dictate them.",2025-07-10T16:00:00Z,high
+30,Email,NPWilliams,GammaCare,"Invoice question","Our invoice shows charges for 150 encounters but we only had 120 this month. Need clarification.",2025-07-10T16:15:00Z,medium
+31,Zendesk,DrKim,BetaClin,"Social history outdated","Note still says 'current smoker' but patient quit 6 months ago and we discussed this. Scribe should pull from previous notes.",2025-07-10T16:30:00Z,medium
+32,Email,DrJohnson,DeltaHealth,"Login issues across all providers","None of our 5 providers can log in this morning. All getting 'authentication failed' error. Started at 8am.",2025-07-10T16:45:00Z,critical
+33,Zendesk,DrLee,AlphaMed,"Thanks for the help","Just wanted to say the support team was great yesterday. Issue resolved!",2025-07-10T17:00:00Z,low
+34,Email,NPChen,GammaCare,"Plan section has wrong follow-up","Note says 'follow up in 2 weeks' but I said 'follow up in 3 months'. Common pattern I'm seeing.",2025-07-10T17:15:00Z,high
+35,Zendesk,DrPatel,BetaClin,"Need HIPAA compliance documentation","Our compliance officer needs SOC2 and BAA documentation for annual audit. Where can I find these?",2025-07-10T17:30:00Z,low

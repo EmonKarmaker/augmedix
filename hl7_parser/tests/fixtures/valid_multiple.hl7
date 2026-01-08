@@ -1,0 +1,12 @@
+MSH|^~\&|HIS|Memorial Hospital|Scheduler|Clinic System|20250502130000||SIU^S12|MSG00001|P|2.5
+SCH|123456|987654|3|4|5|6|GEN^General Consultation^L|8|9|10|^^60^20250502130000^20250502140000|12|13|14|15|16|17|18|19|20|21|Clinic A Room 203
+PID|1||P12345^^^Memorial Hospital^MR||Doe^John^Michael||19850210|M|||123 Main Street^^Chicago^IL^60601^USA
+PV1|1|O|^^^Clinic A||||D67890^Smith^Jane^Dr.^^^MD
+MSH|^~\&|HIS|Memorial Hospital|Scheduler|Clinic System|20250503100000||SIU^S12|MSG00002|P|2.5
+SCH|789012|654321|3|4|5|6|FOLLOWUP^Follow Up Visit^L|8|9|10|^^30^20250503100000^20250503103000|12|13|14|15|16|17|18|19|20|21|Clinic B Room 105
+PID|1||P67890^^^Memorial Hospital^MR||Johnson^Sarah^Ann||19920715|F|||456 Oak Avenue^^Chicago^IL^60602^USA
+PV1|1|O|^^^Clinic B||||D11111^Williams^Robert^Dr.^^^DO
+MSH|^~\&|HIS|Memorial Hospital|Scheduler|Clinic System|20250504140000||SIU^S12|MSG00003|P|2.5
+SCH|456789|123987|3|4|5|6|URGENT^Urgent Care^L|8|9|10|^^45^20250504140000^20250504144500|12|13|14|15|16|17|18|19|20|21|Emergency Room 1
+PID|1||P11111^^^Memorial Hospital^MR||Brown^Michael^James||19780320|M|||789 Pine Road^^Evanston^IL^60201^USA
+PV1|1|E|^^^Emergency||||D22222^Davis^Emily^Dr.^^^MD
